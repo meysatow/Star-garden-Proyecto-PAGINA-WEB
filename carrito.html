@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Carrito - Star Garden</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">
+            <img src="Captura de pantalla 2026-02-19 204321.png" alt="Star Garden">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="flores.html">Flores</a>
+            <a href="catalogo.html">Catalogo</a>
+
+            <a href="carrito.html" class="carrito">
+                🛒 <span class="contador" id="contador">0</span>
+            </a>
+
+            <a href="contacto.html" class="btn-contacto">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<section class="container carrito-section">
+    <h1>Tu carrito</h1>
+
+    <div id="lista-carrito"></div>
+
+    <h3 id="total"></h3>
+</section>
+
+<script src="carrito.js"></script>
+<script>
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+let contador = document.querySelector(".contador");
+if(contador){
+    contador.textContent = carrito.length;
+}
+</script>
+</body>
+</html>

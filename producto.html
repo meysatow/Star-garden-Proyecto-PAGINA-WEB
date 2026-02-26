@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Canasta Ana Paula - Star Garden</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container nav">
+        <div class="logo">
+            <img src="Captura de pantalla 2026-02-19 204321.png" alt="Star Garden">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="flores.html">Flores</a>
+            <a href="catalogo.html">Catalogo</a>
+
+            <!-- CARRITO -->
+            <a href="carrito.html" class="carrito">
+                🛒 <span class="contador">0</span>
+            </a>
+
+            <a href="contacto.html" class="btn-contacto">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<!-- DETALLE PRODUCTO -->
+<section class="container producto-detalle">
+
+    <div class="producto-img">
+        <img src="a70ceeef78928da48327ce04574e431c.jpg" alt="Canasta Ana Paula">
+    </div>
+
+    <div class="producto-info">
+        <h1>Canasta Ana Paula</h1>
+        <p class="destacado">Producto Destacado</p>
+
+        <h3 class="precio">$699</h3>
+
+        <p class="descripcion">
+            Canasta de madera fina café con mix de flores en tonos rosa pastel,
+            margaritas blancas, además de nuestro adorado follaje Dollar.
+        </p>
+
+       <button class="btn agregar-btn"
+onclick="agregarAlCarrito()">
+Agregar al carrito
+</button>
+    </div>
+
+</section>
+
+<!-- PRODUCTOS RELACIONADOS -->
+<section class="container relacionados">
+
+    <h2>Productos relacionados</h2>
+
+    <div class="grid-3">
+
+        <div class="card">
+            <img src="b677be3f2e4e151a6aea5ad58916e59f.jpg">
+            <h4>Box Yumiko</h4>
+            <p>Box circular con arreglo mixto.</p>
+            <strong>$999</strong>
+        </div>
+
+        <div class="card">
+            <img src="cf6430b2abbff316084afe9fa2f7a6d4.jpg">
+            <h4>Jarron Murray</h4>
+            <p>Jarrón blanco con bouquet mixto.</p>
+            <strong>$1200</strong>
+        </div>
+
+        <div class="card">
+            <img src="8e4a9a0bfef7a2638117ff53ef143457.jpg">
+            <h4>Bouquet Julieta</h4>
+            <p>Hortensias, Peonías y rosas.</p>
+            <strong>$2999</strong>
+        </div>
+
+        <div class="card">
+            <img src="85255a9ef6f3634245dcd1a276f040f8.jpg">
+            <h4>Bouquet Evangeline</h4>
+            <p>Boquet 12 rosas con follaje Dollar.</p>
+            <strong>$399</strong>
+        </div>
+
+        <div class="card">
+            <img src="1556e3ee56ec38c2be231600c5b0a33f.jpg">
+            <h4>Bouquet Tiana</h4>
+            <p>Boquet con 8 tulipanes y 2 Gerberas.</p>
+            <strong>$599</strong>
+        </div>
+
+        <div class="card">
+            <img src="139c9ae9960b171364b6b315c794010f.jpg">
+            <h4>Rosa Star</h4>
+            <p>Rosa individual Decorada.</p>
+            <strong>$99</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-main">
+
+    <div class="container footer-row">
+
+        <!-- IZQUIERDA -->
+        <div class="footer-left">
+            <p>@Star Garden</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- CENTRO -->
+        <div class="footer-center">
+            <img src="Captura de pantalla 2026-02-19 204321.png" alt="Star Garden">
+        </div>
+
+        <!-- DERECHA -->
+        <div class="footer-right">
+    <h4>CONTACTANOS</h4>
+
+    <p><i class="fas fa-map-marker-alt"></i> Calle Flor #123</p>
+    <p><i class="fas fa-phone"></i> (662) 123 4567</p>
+    <p><i class="fas fa-clock"></i> 9:00 am – 7:00 pm</p>
+</div>
+
+</footer>
+<script>
+function agregarAlCarrito(){
+
+    let producto = {
+        nombre: "Canasta Ana Paula",
+        precio: 699
+    };
+
+    let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+    carrito.push(producto);
+
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+
+    window.location.href = "carrito.html";
+}
+</script>
+</body>
+</html>

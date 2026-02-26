@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Catálogo - Star Garden</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <div class="container nav">
+        <div class="logo">
+            <img src="Captura de pantalla 2026-02-19 204321.png" alt="Star Garden">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="flores.html">Flores</a>
+            <a href="catalogo.html">Catalogo</a>
+            <a href="#" class="btn-contacto">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="catalogo-hero">
+    <div class="overlay">
+        <h1>Catalogo de bouquets</h1>
+        <p>Bouquets elegantes y frescos para toda ocasión</p>
+        <a href="#premium" class="btn">Ver</a>
+    </div>
+</section>
+
+
+<!-- PREMIUM -->
+<section class="container section-flex" id="premium">
+
+    <div class="text-block">
+        <h2>Bouquet Premium</h2>
+        <p>Ramos elegantes y únicos, hechos con flores frescas y seleccionadas a mano.</p>
+        <a href="producto.html" class="btn">Comprar</a>
+        <a href="contacto.html" class="btn-outline">Cotizar</a>
+    </div>
+
+    <div>
+        <img src="08b1a2668c91cff51a122de8e6698735.jpg" alt="Bouquet Premium">
+    </div>
+
+</section>
+
+<!-- ARREGLOS -->
+<section class="container section-flex reverse">
+
+    <div>
+        <img src="7ab25f94075d17549ad933164b5a42eb.jpg">
+    </div>
+
+    <div class="text-block">
+        <h2>Arreglos florales</h2>
+        <p>Arreglos creativos que llenan de belleza tus momentos especiales.</p>
+        <a href="producto.html" class="btn">Comprar</a>
+        <a href="contacto.html" class="btn-outline">Cotizar</a>
+    </div>
+
+</section>
+
+
+<!-- TEMPORADA -->
+<section class="container temporada">
+
+    <h2>Las Estrellitas de temporada</h2>
+
+    <div class="grid-2">
+
+        <div class="card">
+            <img src="58155b74cda7b22fbd14da3fd5e7cdfe.jpg">
+            <h4>Producto destacado "Bouquet Marisol"</h4>
+            <p>Bouquet compuesto de rosas en tonos cálidos.</p>
+            <strong>$899</strong>
+        </div>
+
+        <div>
+            <div class="card">
+                <img src="4b9e5f69411d5f60c272125c6881678d.jpg">
+                <h4>Bouquet Sofía</h4>
+                <p>Flores en tonos pastel.</p>
+                <strong>$650</strong>
+            </div>
+
+            <div class="card">
+                <img src="e1de08865b8f0e5f8ab9f85639f47267.jpg">
+                <h4>Bouquet Roxy</h4>
+                <p>Flores cálidas con follaje verde.</p>
+                <strong>$560</strong>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INFO -->
+<section class="beneficios">
+    <div class="container info-grid">
+
+    <div>
+        <h4>Síguenos en nuestras redes</h4>
+        <p>Publicamos promociones e ideas.</p>
+    </div>
+
+    <div>
+        <h4>Regístrate</h4>
+        <p>No te pierdas nuestras ofertas.</p>
+    </div>
+
+    <div>
+        <h4>Seguridad garantizada</h4>
+        <p>Protegemos tus datos personales.</p>
+    </div>
+
+    <div>
+        <h4>Agenda con tiempo</h4>
+        <p>Evita imprevistos reservando antes.</p>
+    </div>
+    </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer-main">
+
+    <div class="container footer-row">
+
+        <!-- IZQUIERDA -->
+        <div class="footer-left">
+            <p>@Star Garden</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- CENTRO -->
+        <div class="footer-center">
+            <img src="Captura de pantalla 2026-02-19 204321.png" alt="Star Garden">
+        </div>
+
+        <!-- DERECHA -->
+        <div class="footer-right">
+    <h4>CONTACTANOS</h4>
+
+    <p><i class="fas fa-map-marker-alt"></i> Calle Flor #123</p>
+    <p><i class="fas fa-phone"></i> (662) 123 4567</p>
+    <p><i class="fas fa-clock"></i> 9:00 am – 7:00 pm</p>
+</div>
+    </div>
+
+</footer>
+<script>
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+let contador = document.querySelector(".contador");
+if(contador){
+    contador.textContent = carrito.length;
+}
+</script>
+</body>
+</html>
